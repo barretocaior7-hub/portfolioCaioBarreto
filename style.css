@@ -54,6 +54,7 @@ button:hover,
   font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: 0.08em;
+  color: transparent;
 }
 
 .menu,
@@ -95,21 +96,27 @@ section {
   margin: 0 auto;
 }
 
+
+
 .hero {
   padding: 6rem 2rem 4rem;
-  display: flex;
   align-items: center;
   justify-content: center;
+  
 }
 
 .hero-content {
   max-width: 760px;
+  
+  
 }
 
 .hero h1 {
   font-size: clamp(2.8rem, 5vw, 4.5rem);
   line-height: 1.05;
   margin-bottom: 1.5rem;
+  justify-content: center;
+  
 }
 
 .hero p {
@@ -314,9 +321,10 @@ section {
 
 
 @media (max-width: 860px) {
-  .navbar {
+  .navbar .social-icons-header  {
     flex-direction: column;
     align-items: flex-start;
+    
   }
 
   .hero {
@@ -330,9 +338,11 @@ section {
 
 @media (max-width: 620px) {
   .navbar,
-  .footer {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+  .social-icons-header {
+
+    flex-direction: column;
+    align-items: flex-start;
+    
   }
 
   .main,
@@ -372,6 +382,12 @@ section {
   .projetos .project-grid {
     grid-template-columns: 1fr;
     column-gap: 0;
+  }
+}
+
+@media (max-width: 420px){
+  .projetos .project-grid{
+    column-gap: 90px;
   }
 }
 
